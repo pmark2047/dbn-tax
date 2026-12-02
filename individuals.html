@@ -6,6 +6,7 @@
     <meta name="description" content="Personal tax preparation, transparent quotes, and audit support." />
     <meta name="robots" content="noindex, nofollow" />
     <title>Individual Tax Preparation | DBN Tax</title>
+    <link rel="icon" type="image/jpeg" href="assets/dbn-logo.jpg" />
     <link rel="stylesheet" href="styles.css" />
     <script defer src="app.js"></script>
   </head>
@@ -84,22 +85,26 @@
           <p class="note">General information, not tax advice — talk to us about your situation.</p>
         </div>
       </section>
-      <section class="section narrow">
-        <div class="wrap">
-          <h2>What to bring</h2>
-          <p class="note">
-            DEMO · General checklist, not tax advice. Talk to us about what applies to your return.
-          </p>
-          <form id="checklist" class="checklist panel">
-            <p id="check-count" role="status">0 of 6 ready</p>
-            <progress id="check-progress" value="0" max="6" aria-label="Checklist progress"></progress
-            ><label><input type="checkbox" value="0" />W-2s</label
-            ><label><input type="checkbox" value="1" />1099s</label
-            ><label><input type="checkbox" value="2" />Prior-year tax return</label
-            ><label><input type="checkbox" value="3" />Photo ID</label
-            ><label><input type="checkbox" value="4" />Direct deposit information</label
-            ><label><input type="checkbox" value="5" />Relevant state tax documents</label>
-          </form>
+      <section class="section">
+        <div class="wrap photo-split photo-right checklist-split">
+          <div class="photo-copy">
+            <h2>What to bring</h2>
+            <p class="note">
+              DEMO · General checklist, not tax advice. Talk to us about what applies to your return.
+            </p>
+            <form id="checklist" class="checklist panel">
+              <p id="check-count" role="status">0 of 6 ready</p>
+              <progress id="check-progress" value="0" max="6" aria-label="Checklist progress"></progress
+              ><label><input type="checkbox" value="0" />W-2s</label
+              ><label><input type="checkbox" value="1" />1099s</label
+              ><label><input type="checkbox" value="2" />Prior-year tax return</label
+              ><label><input type="checkbox" value="3" />Photo ID</label
+              ><label><input type="checkbox" value="4" />Direct deposit information</label
+              ><label><input type="checkbox" value="5" />Relevant state tax documents</label>
+            </form>
+          </div>
+          <img class="section-photo" src="assets/photos/us-taxforms.jpg"
+            alt="U.S. tax forms with a calculator, pencil, and manila folder" width="1600" height="2024" loading="lazy" />
         </div>
       </section>
       <section class="cta-band">
@@ -154,6 +159,7 @@
           ><button type="button" data-dialog="demo-requests">Demo requests</button>
         </div>
       </div>
+      <p class="wrap photo-credits">Photos: Unsplash (Olena Kholina, Kelly Sikkema, Scott Graham, Jakub Żerdzicki), Wikimedia Commons (Salt Lake City skyline), Flickr (desk photo, CC-BY). Illustrative photos — not the DBN team or offices.</p>
     </footer>
     <div class="mobile-actions">
       <a href="tel:+18015663636">Call</a><a class="button" href="contact.html#book">Book free consult</a>
