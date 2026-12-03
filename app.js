@@ -234,17 +234,75 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
   }, { threshold: .45 });
   document.querySelectorAll('[data-count]').forEach(counter => counters.observe(counter));
 
-  const reveals = new IntersectionObserver((entries, observer) => {
-    for (const { target, isIntersecting } of entries) {
-      if (!isIntersecting) continue;
-      target.classList.remove('reveal-pending');
-      observer.unobserve(target);
+}
+
+if ('IntersectionObserver' in window) {
+  const driftItems = document.querySelectorAll(
+    '.photo-copy, .quiz-layout > div:first-child, .story-split > div, .tile, .testimonial, .person, .offices article, .review-card',
+  );
+  const photoFrames = [...document.querySelectorAll('[data-parallax]')];
+  const activeItems = new Set();
+  let animationFrame = 0;
+
+  function updateScrollMotion() {
+    animationFrame = 0;
+    if (reducedMotion.matches) return;
+
+    const viewportHeight = window.innerHeight;
+    for (const item of activeItems) {
+      const top = item.getBoundingClientRect().top - Number(item.dataset.driftOffset || 0);
+      const offset = 44 * Math.min(1, Math.max(0, (top / viewportHeight - .48) / .52));
+      item.dataset.driftOffset = offset;
+      item.style.setProperty('--drift', `${offset}px`);
     }
-  });
-  for (const item of document.querySelectorAll('.tile, .testimonial, .person, .offices article')) {
-    if (item.getBoundingClientRect().top < window.innerHeight) continue;
-    item.classList.add('reveal-ready', 'reveal-pending');
-    item.addEventListener('focusin', () => item.classList.remove('reveal-pending'), { once: true });
-    reveals.observe(item);
+    for (const frame of photoFrames) {
+      const { top, height } = frame.getBoundingClientRect();
+      const distance = (viewportHeight - height) / 2 - top;
+      const limit = height * .21;
+      const offset = Math.min(limit, Math.max(-limit, distance * .3));
+      frame.style.setProperty('--photo-offset', `${offset}px`);
+    }
+  }
+
+  function requestMotionFrame() {
+    if (!reducedMotion.matches && !animationFrame) {
+      animationFrame = requestAnimationFrame(updateScrollMotion);
+    }
+  }
+
+  const visibility = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) {
+        activeItems.add(target);
+        target.classList.remove('reveal-pending');
+      } else {
+        activeItems.delete(target);
+      }
+    }
+    requestMotionFrame();
+  }, { rootMargin: '0px 0px 100px' });
+
+  if (!reducedMotion.matches) {
+    for (const item of driftItems) {
+      item.classList.add('scroll-drift');
+      const group = item.closest('.grid');
+      if (item.getBoundingClientRect().top >= window.innerHeight) {
+        const index = group ? Array.from(group.children).indexOf(item) : 0;
+        item.style.setProperty('--reveal-delay', `${Math.max(0, index % 4) * 65}ms`);
+        item.classList.add('reveal-ready', 'reveal-pending');
+        item.addEventListener('focusin', () => item.classList.remove('reveal-pending'), { once: true });
+      }
+      visibility.observe(item);
+    }
+    window.addEventListener('scroll', requestMotionFrame, { passive: true });
+    window.addEventListener('resize', requestMotionFrame);
+    reducedMotion.addEventListener('change', () => {
+      if (reducedMotion.matches) {
+        for (const frame of photoFrames) frame.style.removeProperty('--photo-offset');
+      } else {
+        requestMotionFrame();
+      }
+    });
+    requestMotionFrame();
   }
 }

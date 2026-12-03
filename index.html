@@ -21,17 +21,18 @@
           <span class="demo-label">Demo redesign preview</span>
           <div class="utility-links">
             <a href="tel:+18015663636">(801) 566-3636</a
-            ><a href="https://pacesetterapp.com/dbntax">Client Portal</a
             ><button type="button" data-dialog="client-hub">Client Hub</button
             ><a class="button" href="contact.html#book">Book Free Consultation</a>
           </div>
         </div>
       </div>
       <div class="wrap nav-row">
+        <details class="nav-toggle">
+          <summary aria-label="Main menu"><span aria-hidden="true"></span></summary>
+        </details>
         <a href="index.html" aria-label="DBN Tax home"
           ><img src="assets/dbn-logo.jpg" alt="DBN Tax" class="logo" width="507" height="149"
         /></a>
-        <details class="nav-toggle"><summary>Menu</summary></details>
         <nav aria-label="Main navigation">
           <details class="services-menu">
             <summary>Services</summary>
@@ -43,72 +44,69 @@
           <a href="our-story.html">Our Story</a><a href="team.html">Team</a><a href="irs-help.html">IRS Help</a
           ><a href="contact.html">Contact</a>
         </nav>
+        <a class="portal-pill" href="https://pacesetterapp.com/dbntax">Portal</a>
       </div>
     </header>
     <main id="main">
-      <section class="hero photo-band">
-        <img class="band-photo" src="assets/photos/hero-slc.jpg"
-            alt="Salt Lake City skyline with the Wasatch Mountains behind it" width="1920" height="1080" fetchpriority="high" />
-        <div class="season"><div class="wrap">Now booking 2026 tax returns — free consultations are open.</div></div>
+      <div class="season"><div class="wrap">Now booking 2026 tax returns — free consultations are open.</div></div>
+      <section class="hero">
         <div class="wrap hero-inner">
-          <p class="eyebrow hero-eyebrow">UTAH TAX, ACCOUNTING &amp; PAYROLL</p>
-          <h1>Your taxes, handled by people who used to work for the IRS.</h1>
-          <p class="lead">
-            A family-run firm with offices in American Fork and Salt Lake City.<br class="desktop-break" />
-            Start with a free consultation.
-          </p>
-          <div class="actions">
-            <a class="button" href="contact.html#book">Book a Free Consultation</a
-            ><a class="button outline" href="tel:+18015663636">Call (801) 566-3636</a>
+          <div class="hero-copy">
+            <h1>Your taxes, handled by people who used to work for the IRS.</h1>
+            <p class="lead">A family-run tax firm with offices in American Fork and Salt Lake City.</p>
+            <a class="button" href="contact.html#book">Book a Free Consultation</a>
           </div>
-          <p class="trust-line">
-            Enrolled Agents <span>·</span> Former IRS auditors <span>·</span> Two Utah offices
-          </p>
-        </div>
-      </section>
-      <section class="section audience">
-        <div class="wrap">
-          <p class="eyebrow">Tax preparation</p>
-          <h2>Who we help</h2>
-          <div class="grid two doors">
-            <article class="tile">
-              <h3>Individuals</h3>
-              <p>Personal tax preparation with clear quotes and support if you’re audited.</p>
-              <a class="text-link" href="individuals.html">Explore personal taxes</a>
-            </article>
-            <article class="tile">
-              <h3>Businesses</h3>
-              <p>Tax preparation and entity-choice guidance for small and mid-sized businesses.</p>
-              <a class="text-link" href="businesses.html">Explore business taxes</a>
-            </article>
+          <div class="hero-visual" data-parallax>
+            <img class="band-photo" src="assets/photos/hero-slc.jpg"
+              alt="Salt Lake City skyline with the Wasatch Mountains behind it"
+              width="1920" height="1080" fetchpriority="high" />
           </div>
         </div>
       </section>
-      <section class="section ruled">
+      <section class="rating-band" aria-label="Google rating">
+        <div class="wrap rating-inner">
+          <span class="stars stars-aggregate" aria-hidden="true">★★★★<span class="partial-star">★</span></span>
+          <strong>4.7 out of 5 on Google · 141 reviews</strong>
+          <a href="https://reviews.birdeye.com/dbn-tax-167853279253965">Read all reviews on Google</a>
+        </div>
+      </section>
+      <nav class="wrap service-nav" aria-label="Service shortcuts">
+        <a href="individuals.html">Individual</a>
+        <a href="businesses.html">Businesses</a>
+        <a href="accounting.html">Accounting</a>
+        <a href="payroll.html">Payroll</a>
+      </nav>
+      <section class="section ruled feature-section">
         <div class="wrap photo-split photo-left">
           <div class="photo-copy">
             <h2>How it works</h2>
-            <ol class="steps">
-              <li>
-                <h3>Free consultation</h3>
-                <p>Tell us about your situation and find out what we’ll need to get started.</p>
-              </li>
-              <li>
-                <h3>We prepare &amp; review with you</h3>
-                <p>We prepare your return and walk through it with you.</p>
-              </li>
-              <li>
-                <h3>You file with confidence</h3>
-                <p>Know what you’re filing and where to turn if a question comes up.</p>
-              </li>
-            </ol>
+            <p>Start with a free consultation so we can hear about your situation and tell you what to bring. We’ll prepare your return and walk through it with you before you file.</p>
+            <a class="text-link" href="contact.html#book">Start with a consultation</a>
           </div>
           <img class="section-photo" src="assets/photos/us-meeting.jpg"
             alt="Two people reviewing documents at a table" width="1600" height="1067" loading="lazy" />
         </div>
       </section>
+      <section class="section pricing feature-section">
+        <div class="wrap photo-split photo-right">
+          <div class="photo-copy">
+            <p class="eyebrow">Transparent pricing</p>
+            <h2>Know what’s included.</h2>
+            <p>Your personal tax quote includes these items with no hidden fees.</p>
+            <a class="text-link" href="contact.html#book">Get an exact quote</a>
+            <ul class="inclusions">
+              <li>E-filing</li>
+              <li>Direct deposit setup</li>
+              <li>Multi-state filings</li>
+              <li>A printed copy of your return</li>
+            </ul>
+          </div>
+          <img class="section-photo" src="assets/photos/us-writing.jpg"
+            alt="A person writing by hand at a table" width="1600" height="1068" loading="lazy" />
+        </div>
+      </section>
       <section class="section white services">
-        <div class="wrap services-layout">
+        <div class="wrap">
           <div>
             <p class="eyebrow">Tax, accounting &amp; payroll</p>
             <h2>Four ways we can help</h2>
@@ -137,7 +135,7 @@
           </div>
         </div>
       </section>
-      <section class="section story-band">
+      <section class="section story-band mountain-watermark">
         <div class="wrap split story-split">
           <div>
             <p class="eyebrow">Our story</p>
@@ -157,33 +155,72 @@
           <div><strong data-count="4">4</strong><span>Service areas</span></div>
         </div>
       </section>
-      <section class="section photo-band quote-band" aria-label="Featured client testimonial">
-        <img class="band-photo" src="assets/photos/desk-2.jpg"
-            alt="Overhead view of a desk with a laptop, a calculator, and printed charts" width="1024" height="590" loading="lazy" />
-        <figure class="wrap featured-quote">
-          <blockquote>
-            “Quickbooks lost everything and I had no payroll. Within a week, DBN Tax had everything fixed and
-            we were processing payroll!”
-          </blockquote>
-          <figcaption>Tess</figcaption>
-        </figure>
+      <section class="client-testimonials" aria-labelledby="client-testimonials-title">
+        <div class="title-band"><h2 class="wrap" id="client-testimonials-title">What clients say</h2></div>
+        <div class="section photo-band quote-band" data-parallax>
+          <img class="band-photo" src="assets/photos/desk-2.jpg"
+              alt="Overhead view of a desk with a laptop, a calculator, and printed charts" width="1024" height="590" loading="lazy" />
+          <figure class="wrap featured-quote">
+            <blockquote>
+              “Quickbooks lost everything and I had no payroll. Within a week, DBN Tax had everything fixed and
+              we were processing payroll!”
+            </blockquote>
+            <figcaption>Tess</figcaption>
+          </figure>
+        </div>
+        <div class="section supporting-quotes">
+          <div class="wrap">
+            <div class="grid two">
+              <figure class="testimonial">
+                <h3>Very Grateful</h3>
+                <blockquote>
+                  “Can't say enough good about DBN Tax. Very grateful for the advise and wading through all the
+                  messes. Thanks guys!”
+                </blockquote>
+                <figcaption>Brent</figcaption>
+              </figure>
+              <figure class="testimonial">
+                <h3>The Very Best</h3>
+                <blockquote>“I have personally used DBN Tax for 20 years. They truly are the very best!”</blockquote>
+                <figcaption>Gary</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
       </section>
-      <section class="section supporting-quotes">
-        <div class="wrap">
-          <h2>What clients say</h2>
-          <div class="grid two">
-            <figure class="testimonial">
-              <h3>Very Grateful</h3>
-              <blockquote>
-                “Can't say enough good about DBN Tax. Very grateful for the advise and wading through all the
-                messes. Thanks guys!”
-              </blockquote>
-              <figcaption>Brent</figcaption>
+      <section class="google-reviews" aria-labelledby="google-reviews-title">
+        <div class="title-band"><h2 class="wrap" id="google-reviews-title">Google Reviews</h2></div>
+        <div class="section review-wall">
+          <div class="wrap grid three">
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“I have been working with Hunter Belnap at DBN Tax for five years and could not be happier. He takes the time to explain everything clearly, responds quickly whenever I have questions, and consistently gets my return done well ahead of the deadline. Hunter and the entire firm are top notch. Highly recommend.”</blockquote>
+              <figcaption>Google review</figcaption>
             </figure>
-            <figure class="testimonial">
-              <h3>The Very Best</h3>
-              <blockquote>“I have personally used DBN Tax for 20 years. They truly are the very best!”</blockquote>
-              <figcaption>Gary</figcaption>
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“I was so worried about how confusing my taxes would be with having renters and other things but DBN Tax was so easy to work with in every way. They were very accommodating about uploading my documents and very attentive about any questions. Eldon, who actually did my taxes, was so kind and friendly and easy to work with the whole time.”</blockquote>
+              <figcaption>Google review</figcaption>
+            </figure>
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“We have worked with DBN for several years now. I enjoyed working with Connor! He is knowledgeable and offered some great advise. It's nice to have someone you can trust to be in your corner.”</blockquote>
+              <figcaption>Google review</figcaption>
+            </figure>
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“I reached out to DBN Tax, and even though it was late in March they fit me in and were able to get my taxes done before tax day!”</blockquote>
+              <figcaption>Google review</figcaption>
+            </figure>
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“We didn't have to do anything and Tanner took care of us.”</blockquote>
+              <figcaption>Google review</figcaption>
+            </figure>
+            <figure class="review-card">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <blockquote>“Really informative, accurate, and kind. I hate the stress of tax season but they really help out!”</blockquote>
+              <figcaption>Google review</figcaption>
             </figure>
           </div>
         </div>
@@ -238,24 +275,6 @@
               <a class="text-link" href="contact.html#book">Book a free consultation for your exact quote</a>
             </div>
           </form>
-        </div>
-      </section>
-      <section class="section pricing">
-        <div class="wrap photo-split photo-right">
-          <div class="photo-copy">
-            <p class="eyebrow">Transparent pricing</p>
-            <h2>Know what’s included.</h2>
-            <p>Your personal tax quote includes these items with no hidden fees.</p>
-            <a class="text-link" href="contact.html#book">Get an exact quote</a>
-            <ul class="inclusions">
-              <li>E-filing</li>
-              <li>Direct deposit setup</li>
-              <li>Multi-state filings</li>
-              <li>A printed copy of your return</li>
-            </ul>
-          </div>
-          <img class="section-photo" src="assets/photos/us-writing.jpg"
-            alt="A person writing by hand at a table" width="1600" height="1068" loading="lazy" />
         </div>
       </section>
       <section class="section">
@@ -375,6 +394,7 @@
             ><img src="assets/dbn-logo.jpg" alt="DBN Tax" class="logo" width="507" height="149"
           /></a>
           <p>Balance. Expertise. Integrity.</p>
+          <p class="sister-company">Sister company <a href="payroll.html">Wasatch Payroll</a></p>
         </div>
         <div>
           <h3>American Fork</h3>
@@ -415,6 +435,13 @@
     <div class="mobile-actions">
       <a href="tel:+18015663636">Call</a><a class="button" href="contact.html#book">Book free consult</a>
     </div>
+    <a class="chat-bubble" href="contact.html#book" aria-label="Open the demo consultation form">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-3.5A8.5 8.5 0 1 1 21 11.5Z"
+          stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        <path d="M9 11.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </svg>
+    </a>
     <dialog id="client-hub" aria-labelledby="hub-title">
       <div class="dialog-head">
         <h2 id="hub-title">Client Hub</h2>
