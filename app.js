@@ -237,11 +237,14 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
 
 const heroPhoto = document.querySelector('.hero .band-photo');
 if (heroPhoto) {
+  const hero = heroPhoto.closest('.hero');
   let frame = 0;
   function updateHeroPhoto() {
     frame = 0;
     if (reducedMotion.matches) return;
-    const offset = Math.min(20, Math.max(0, window.scrollY * .1));
+    const scroll = window.scrollY;
+    const heroEnd = hero.getBoundingClientRect().bottom + scroll;
+    const offset = Math.max(0, Math.min(scroll, heroEnd)) * .1;
     heroPhoto.style.setProperty('--hero-photo-offset', `${offset}px`);
   }
 
@@ -250,6 +253,15 @@ if (heroPhoto) {
   }
 
   window.addEventListener('scroll', requestHeroUpdate, { passive: true });
+  new ResizeObserver(requestHeroUpdate).observe(hero);
   reducedMotion.addEventListener('change', requestHeroUpdate);
   requestHeroUpdate();
+}
+
+const reviewStrip = document.querySelector('.review-strip');
+if (reviewStrip && 'IntersectionObserver' in window) {
+  const reviewsInView = new IntersectionObserver(([entry]) => {
+    document.body.classList.toggle('review-strip-visible', entry.isIntersecting);
+  }, { rootMargin: '-101px 0px 0px' });
+  reviewsInView.observe(reviewStrip);
 }
