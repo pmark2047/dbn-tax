@@ -189,13 +189,7 @@ summary::-webkit-details-marker { display: none; }
 .rating-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1.2rem; text-align: center; }
 .rating-inner a { font-weight: 650; }
 .stars { color: #a76c00; font: 1.22rem/1.3 system-ui, sans-serif; letter-spacing: .12em; white-space: nowrap; }
-.stars-aggregate { color: #ffd361; }
-.partial-star {
-  background: linear-gradient(90deg, #ffd361 70%, #a3accd 70%);
-  background-clip: text;
-  color: transparent;
-  letter-spacing: 0;
-}
+.stars-aggregate { fill: #ffd361; }
 .service-nav {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

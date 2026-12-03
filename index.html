@@ -65,7 +65,20 @@
       </section>
       <section class="rating-band" aria-label="Google rating">
         <div class="wrap rating-inner">
-          <span class="stars stars-aggregate" aria-hidden="true">★★★★<span class="partial-star">★</span></span>
+          <svg class="stars-aggregate" width="105" height="20" viewBox="0 0 105 20" aria-hidden="true">
+            <defs>
+              <path id="rating-star" d="M10 0 13.1 6.6 20 7.6 15 12.5 16.2 19.5 10 16.2 3.8 19.5 5 12.5 0 7.6 6.9 6.6Z" />
+              <linearGradient id="rating-star-partial">
+                <stop offset="70%" stop-color="#ffd361" />
+                <stop offset="70%" stop-color="#a3accd" />
+              </linearGradient>
+            </defs>
+            <use href="#rating-star" />
+            <use href="#rating-star" x="21" />
+            <use href="#rating-star" x="42" />
+            <use href="#rating-star" x="63" />
+            <use href="#rating-star" x="84" fill="url(#rating-star-partial)" />
+          </svg>
           <strong>4.7 out of 5 on Google · 141 reviews</strong>
           <a href="https://reviews.birdeye.com/dbn-tax-167853279253965">Read all reviews on Google</a>
         </div>
