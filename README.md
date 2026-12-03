@@ -6,7 +6,7 @@ The header and footer reference `assets/dbn-logo.jpg`. Add the unchanged [origin
 
 ## Pitch notes
 
-- Start on the homepage, try the return estimator, and book a free consultation using sample information. Open **Demo requests** in the footer to see the saved request and reset the demo.
+- Try the return estimator on Individuals or Businesses, then book a free consultation using sample information. Open **Demo requests** in the Contact page footer to see the saved request and reset the demo.
 - Try **What to bring** on Individuals and **Secure Upload demo** under Client Hub. Only sample booking details and checklist selections persist in browser storage. The file picker does not read, save, or send a file. The Client Portal and Payroll Login links lead to the live services.
 - Wix cannot import this custom site. After a sale, rebuild the design and workflows inside Wix or move the site to hosting that accepts custom files.
 

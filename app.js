@@ -163,7 +163,7 @@ fileInput.addEventListener('change', () => {
 hub.addEventListener('close', () => { uploadStatus.textContent = uploadMessage; });
 
 const resetButton = document.querySelector('#reset-demo');
-resetButton.addEventListener('click', () => {
+resetButton?.addEventListener('click', () => {
   if (!window.confirm('Clear the saved demo requests and checklist progress in this browser?')) return;
   try {
     localStorage.removeItem(requestsKey);
@@ -179,10 +179,6 @@ resetButton.addEventListener('click', () => {
     bookingConfirmation.hidden = true;
     document.querySelector('#booking-details').replaceChildren();
     bookingError.hidden = true;
-  }
-  if (estimator) {
-    estimator.reset();
-    estimator.dispatchEvent(new Event('change'));
   }
   renderRequests();
 });
