@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Small and mid-sized business tax preparation and entity-choice guidance." />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Business Tax Preparation | DBN Tax</title>
+    <link rel="icon" type="image/jpeg" href="assets/dbn-logo.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-head">
+      <div class="utility">
+        <div class="wrap utility-row">
+          <span class="demo-label">Demo redesign preview</span>
+          <div class="utility-links">
+            <a href="tel:+18015663636">(801) 566-3636</a
+            ><button type="button" data-dialog="client-hub">Client Hub</button
+            ><a class="button" href="contact.html#book">Book Free Consultation</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap nav-row">
+        <details class="nav-toggle">
+          <summary aria-label="Main menu"><span aria-hidden="true"></span></summary>
+        </details>
+        <a href="index.html" aria-label="DBN Tax home"
+          ><img src="assets/dbn-logo.jpg" alt="DBN Tax" class="logo" width="507" height="149"
+        /></a>
+        <nav aria-label="Main navigation">
+          <details class="services-menu">
+            <summary>Services</summary>
+            <div class="submenu">
+              <a href="individuals.html">Individuals</a><a href="businesses.html" aria-current="page">Businesses</a
+              ><a href="accounting.html">Accounting</a><a href="payroll.html">Payroll</a>
+            </div>
+          </details>
+          <a href="our-story.html">Our Story</a><a href="team.html">Team</a><a href="irs-help.html">IRS Help</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <a class="portal-pill" href="https://pacesetterapp.com/dbntax">Portal</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="eyebrow">Businesses</p>
+          <h1>Tax support for business owners</h1>
+          <p class="lead">
+            We are small business owners ourselves. We help small and mid-sized businesses prepare their returns
+            and understand their entity options.
+          </p>
+          <a class="button" href="contact.html#book">Book a Free Consultation</a>
+        </div>
+      </section>
+      <section class="section white">
+        <div class="wrap editorial-layout">
+          <h2>Understand your entity options</h2>
+          <div>
+            <div class="grid two">
+              <article class="tile">
+                <h3>Sole proprietorship</h3>
+                <p>An individual owns the business and generally reports its activity on their personal return.</p>
+              </article>
+              <article class="tile">
+                <h3>Partnership</h3>
+                <p>Two or more owners generally share income and losses, which pass through to their own returns.</p>
+              </article>
+              <article class="tile">
+                <h3>S-Corp</h3>
+                <p>
+                  Eligible businesses can elect treatment that generally passes income and losses through to
+                  shareholders.
+                </p>
+              </article>
+              <article class="tile">
+                <h3>C-Corp</h3>
+                <p>The corporation files its own return and generally pays tax on its income.</p>
+              </article>
+              <article class="tile">
+                <h3>LLC election</h3>
+                <p>
+                  An LLC’s default tax classification depends on ownership. An eligible LLC can elect a different
+                  classification.
+                </p>
+              </article>
+            </div>
+            <p class="note">General information, not tax advice — talk to us about your situation.</p>
+        </div>
+      </section>
+      <section class="section narrow">
+        <div class="wrap">
+          <h2>Business tax questions</h2>
+          <div class="accordion">
+            <details>
+              <summary>How do I choose a business entity?</summary>
+              <div class="answer">
+                <p>
+                  The right choice depends on how you own and run the business. We can walk through the tax
+                  considerations with you in a free initial consultation.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>How is my LLC taxed?</summary>
+              <div class="answer">
+                <p>
+                  An LLC is a legal structure. For federal income tax, a single-member LLC is generally disregarded
+                  by default and a multi-member LLC generally defaults to partnership treatment. Eligible LLCs can
+                  elect corporate treatment.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Can you help a business that’s already operating?</summary>
+              <div class="answer">
+                <p>Yes. We work with small and mid-sized businesses on tax preparation and planning.</p>
+              </div>
+            </details>
+          </div>
+          <p class="note">General information, not tax advice — talk to us about your situation.</p>
+        </div>
+      </section>
+      <section class="section quiz" id="return-estimator">
+        <div class="wrap quiz-layout">
+          <div>
+            <p class="eyebrow">DEMO · Return estimator</p>
+            <h2>What will my return cost?</h2>
+            <p>See how involved your return might be before getting an exact quote.</p>
+            <p>Filing an individual return too? See <a class="text-link" href="individuals.html#quote">what’s included in a personal tax quote</a>.</p>
+            <p class="note">General information, not tax advice — talk to us about your situation.</p>
+          </div>
+          <form id="estimator" class="panel form-grid">
+            <label
+              >Return type<select name="returnType" required>
+                <option value="">Select a return type</option>
+                <option value="individual">Individual</option>
+                <option value="business" selected>Business</option>
+              </select></label
+            >
+            <label
+              >States to file in<select name="states" required>
+                <option value="">Select number of states</option>
+                <option value="one">One state</option>
+                <option value="multiple">Multiple states</option>
+              </select></label
+            >
+            <label
+              >Income sources<select name="income" required>
+                <option value="">Select income sources</option>
+                <option value="w2">W-2 only</option>
+                <option value="1099">Includes 1099s</option>
+                <option value="rental">Rental or business income</option>
+              </select></label
+            >
+            <label id="entity-question" hidden
+              >Business entity<select name="entity" disabled>
+                <option value="">Select your entity</option>
+                <option value="sole">Sole proprietorship</option>
+                <option value="partnership">Partnership</option>
+                <option value="s-corp">S-Corp</option>
+                <option value="c-corp">C-Corp</option>
+                <option value="llc">LLC</option>
+                <option value="unsure">Not sure</option>
+              </select></label
+            >
+            <div class="full"><button type="submit" class="button">See my complexity band</button></div>
+            <div class="result full" id="estimate-result" hidden tabindex="-1">
+              <p class="eyebrow">Demo complexity band</p>
+              <h3 id="estimate-band"></h3>
+              <p id="estimate-factors"></p>
+              <a class="text-link" href="contact.html#book">Book a free consultation for your exact quote</a>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section class="cta-band">
+        <div class="wrap split">
+          <div>
+            <h2>Start with a free consultation.</h2>
+            <p>Tell us what you need help with and we’ll talk through the next steps.</p>
+          </div>
+          <a class="button" href="contact.html#book">Book a Free Consultation</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a href="index.html" aria-label="DBN Tax home"
+            ><img src="assets/dbn-logo.jpg" alt="DBN Tax" class="logo" width="507" height="149"
+          /></a>
+          <p>Balance. Expertise. Integrity.</p>
+          <p class="sister-company">Sister company <a href="payroll.html">Wasatch Payroll</a></p>
+        </div>
+        <div>
+          <h3>American Fork</h3>
+          <address>826 E State St Ste. 110<br />American Fork, UT 84003</address>
+        </div>
+        <div>
+          <h3>Salt Lake City</h3>
+          <address>6798 S 1300 E<br />Salt Lake City, UT 84121</address>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p>
+            <a href="tel:+18015663636">(801) 566-3636</a><br /><a href="mailto:office@dbntax.com"
+              >office@dbntax.com</a
+            ><br />Monday–Friday, 9:00 AM–5:30 PM
+          </p>
+          <div class="portal-links">
+            <div>
+              <a href="https://pacesetterapp.com/dbntax">Client Portal</a
+              ><small>Firm code <strong>dbntax</strong></small>
+            </div>
+            <div>
+              <a href="https://login.accountantsoffice.com">Payroll Login</a
+              ><small>Firm code <strong>donal0116</strong></small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <p>© 2026 DBN Tax LLC. All rights reserved.<br />Demo redesign preview — not the live dbntax.com site.</p>
+        <div>
+          <a href="https://www.dbntax.com/privacy-policy">Privacy Policy</a>
+        </div>
+      </div>
+      <p class="wrap photo-credits">Photos: Unsplash (Olena Kholina, Kelly Sikkema, Scott Graham, Jakub Żerdzicki), Wikimedia Commons (Salt Lake City skyline), Flickr (desk photo, CC-BY). Illustrative photos — not the DBN team or offices.</p>
+    </footer>
+    <div class="mobile-actions">
+      <a href="tel:+18015663636">Call</a><a class="button" href="contact.html#book">Book free consult</a>
+    </div>
+    <a class="chat-bubble" href="contact.html#book" aria-label="Open the demo consultation form">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-3.5A8.5 8.5 0 1 1 21 11.5Z"
+          stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        <path d="M9 11.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </svg>
+    </a>
+    <dialog id="client-hub" aria-labelledby="hub-title">
+      <div class="dialog-head">
+        <h2 id="hub-title">Client Hub</h2>
+        <form method="dialog"><button class="close" aria-label="Close Client Hub">×</button></form>
+      </div>
+      <div class="portal-links">
+        <div>
+          <a href="https://pacesetterapp.com/dbntax">Client Portal</a
+          ><small>Firm code <strong>dbntax</strong></small>
+        </div>
+        <div>
+          <a href="https://login.accountantsoffice.com">Payroll Login</a
+          ><small>Firm code <strong>donal0116</strong></small>
+        </div>
+      </div>
+      <div class="upload">
+        <h3>Secure Upload demo</h3>
+        <p>Choose a sample file to preview the upload experience.</p>
+        <label for="sample-file">Sample file</label><input id="sample-file" type="file" />
+        <p id="upload-status" role="status">Demo only — no files are uploaded or stored.</p>
+      </div>
+    </dialog>
+  </body>
+</html>
